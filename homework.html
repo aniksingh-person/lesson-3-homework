@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Restaurant Menu Card</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background-color: #f1310f;
+            color: #e02626;
+        }
+
+        .menu-card {
+            width: 600px;
+            border: 3px solid #76b79d;
+            border-radius: 15px;
+            background-color: #00ff26;
+            box-shadow: 0 0 20px #170ce8;
+        }
+
+        .restaurant-name {
+            font-size: 42px;
+            font-weight: bold;
+            color: #e41a1a;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px #39f3da;
+        }
+
+        .tagline {
+            font-size: 18px;
+            font-style: italic;
+            text-align: center;
+            color: #6b4226;
+            text-decoration: underline;
+        }
+
+        .menu-section {
+            border: 2px solid #07f803;
+            box-shadow: 0 0 8px #d20f97;
+        }
+
+        .section-title {
+            font-size: 26px;
+            color: #a0512d75;
+            text-transform: capitalize;
+            text-decoration: overline;
+        }
+
+        .dish-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #9205f7;
+            text-transform: capitalize;
+        }
+
+        .dish-name:hover {
+            transform: scale(1.1);
+        }
+
+        .dish-description {
+            font-size: 15px;
+            line-height: 1.6;
+            text-indent: 30px;
+            color: #1404f8d9;
+        }
+
+        .special-offer {
+            font-size: 22px;
+            font-weight: bold;
+            color: #ffffff;
+            background-color: #b22222;
+            text-align: center;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 3px #000000;
+            box-shadow: 0 0 12px #b22222;
+            transform: rotate(-2deg);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="menu-card">
+
+        <h1 class="restaurant-name">Famous Fantistic cafe</h1>
+
+        <p class="tagline">Food in a flash fresh and quick</p>
+
+        <div class="menu-section">
+            <h2 class="section-title">starters</h2>
+
+            <p class="dish-name">cheese cake with cream inside</p>
+            <p class="dish-description">
+               smooth delicous creamy cheese cake
+            </p>
+
+            <p class="dish-name">spicy corn bites</p>
+            <p class="dish-description">
+                Crunchy corn bites served with a tangy dip for a perfect evening snack.
+            </p>
+        </div>
+
+        <div class="menu-section">
+            <h2 class="section-title">main course</h2>
+
+            <p class="dish-name">rice with plan curry</p>
+            <p class="dish-description">
+               It is nice simple curry with no extra curry 
+            </p>
+
+            <p class="dish-name">cheese pizza</p>
+            <p class="dish-description">
+                A golden strech pizza loaded with fresh cheese.
+            </p>
+        </div>
+
+        <p class="special-offer">New years special-offer 35% off</p>
+
+    </div>
+
+</body>
+
+</html>
